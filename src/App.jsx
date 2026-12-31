@@ -67,6 +67,7 @@ function App() {
   level="Senior level"
   logo="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg"
 />
+
 </div>
 
 )
